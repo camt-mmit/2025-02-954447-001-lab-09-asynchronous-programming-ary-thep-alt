@@ -14,6 +14,8 @@ import { Profile } from '../../types';
 export class ProfileForm {
   readonly data = model.required<Profile>();
 
+  // protected readonly model = linkedSignal() ทำ compute แบบที่เซ็ทค่าได้เองจ้า
+
   protected readonly friendsCountKey = createMetadataKey<number>();
 
   protected readonly form = form(this.data, (path) => {
